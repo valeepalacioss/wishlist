@@ -122,4 +122,13 @@ function startCountdowns(){
   document.querySelectorAll('.count-card[data-target]').forEach(card=>{updateCountdown(card);setInterval(()=>updateCountdown(card),30000);});
 }
 async function init(){try{let r=await fetch('products.json',{cache:'no-store'});if(r.ok){let data=await r.json();if(Array.isArray(data))published=data.map(p=>({...p,category:normalizeCategory(p.category)}))}}catch{}products=structuredClone(published);try{let local=localStorage.getItem(key);if(local){let data=JSON.parse(local);if(Array.isArray(data))products=data.map(p=>({...p,category:normalizeCategory(p.category)}))}}catch{}render();startCountdowns()}init();
+</script><script>
+const accesoEditor = new URLSearchParams(
+  window.location.search
+).get("editar") === "1";
+
+if (!accesoEditor) {
+  document.getElementById("admin").style.display = "none";
+  document.getElementById("adminbar").style.display = "none";
+}
 </script></body></html>
