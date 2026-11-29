@@ -1,0 +1,5 @@
+[
+ {"id":"demo-1","name":"Lip gloss","brand":"Ejemplo","category":"Belleza","price":14990,"description":"Producto de demostración · reemplázalo por tu favorito","image":"","link":"","color":"#f5d5e2"},
+ {"id":"demo-2","name":"Bolso cherry","brand":"Ejemplo","category":"Moda","price":39990,"description":"Producto de demostración","image":"","link":"","color":"#dcebf3"},
+ {"id":"demo-3","name":"Joyas doradas","brand":"Ejemplo","category":"Accesorios","price":24990,"description":"Producto de demostración","image":"","link":"","color":"#dce9ca"}
+]
